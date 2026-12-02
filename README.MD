@@ -199,22 +199,27 @@
 
 ---
 
+
+---
+
 <h2 align="center">◈ GITHUB ANALYTICS</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=adityayadav176&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityayadav176&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=adityayadav176&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=adityayadav176&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=adityayadav176&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img width="70%" src="https://streak-stats.demolab.com/?user=adityayadav176&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 </p>
 
 <h3 align="center">Contribution Activity</h3>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityayadav176&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=adityayadav176&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Graph" />
 </p>
+
+---
 
 ---
 
