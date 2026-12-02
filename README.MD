@@ -220,7 +220,38 @@
 </p>
 
 ---
+---
 
+<h2 align="center">◈ HIRE ME</h2>
+
+<p align="center">
+  <b>Looking for a developer who loves building real-world software?</b>
+</p>
+
+<p align="center">
+  I'm open to <b>Software Engineering Internships, Entry-Level SDE Roles, Backend Development Opportunities,</b> and <b>Open-Source Collaborations.</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ROLE-Backend%20%7C%20Full--Stack-0DCAF0?style=for-the-badge" alt="Backend and Full Stack" />
+  <img src="https://img.shields.io/badge/FOCUS-Software%20Engineering-7C3AED?style=for-the-badge" alt="Software Engineering" />
+  <img src="https://img.shields.io/badge/STATUS-Open%20to%20Opportunities-16A34A?style=for-the-badge" alt="Open to Opportunities" />
+</p>
+
+<p align="center">
+  <a href="mailto:ay6598aditya@gmail.com">
+    <img src="https://img.shields.io/badge/HIRE_ME-Contact%20via%20Email-00C7B7?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire me via email" />
+  </a>
+  <a href="https://www.linkedin.com/in/aditya-yadav-431675370/">
+    <img src="https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Let's build something impactful together.</i>
+</p>
+
+---
 ---
 
 <h2 align="center">◈ LET'S CONNECT</h2>
