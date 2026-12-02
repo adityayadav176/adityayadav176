@@ -1,218 +1,241 @@
- <!-- HEADER -->
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:007BFF,100:001F54&height=210&section=header&text=Aditya%20Yadav&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Backend%20Focused%20Software%20Developer&descAlignY=60&descSize=17" width="100%" alt="Aditya Yadav" />
+ <p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,50:102A56,100:00CFFF&height=220&section=header&text=ADITYA%20YADAV&fontSize=58&fontColor=FFFFFF&fontAlignY=40&desc=BACKEND%20ENGINEERING%20%7C%20FULL%20STACK%20DEVELOPMENT&descSize=15&descAlignY=65&fontFamily=Orbitron" width="100%" alt="Aditya Yadav banner" />
 </p>
 
-<h1 align="center">Hi, I'm Aditya Yadav 👋</h1>
+<h2 align="center">Building Systems That Scale. 🚀</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Backend-Focused+Full+Stack+Developer;Building+Scalable+Backend+Systems;Open+Source+Contributor;Exploring+AI%2FML+%26+Distributed+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=800&color=00D9FF&center=true&vCenter=true&width=700&lines=Backend-Focused+Software+Developer;Full+Stack+JavaScript+Developer;Open+Source+Contributor;Exploring+AI%2FML+%26+Distributed+Systems" alt="Typing animation" />
 </p>
 
 <p align="center">
   <a href="https://github.com/adityayadav176">
-    <img src="https://komarev.com/ghpvc/?username=adityayadav176&label=PROFILE%20VIEWS&color=007BFF&style=flat-square" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=adityayadav176&style=for-the-badge&color=0DCAF0&label=PROFILE+VIEWS" alt="Profile views" />
   </a>
   <a href="https://github.com/adityayadav176?tab=followers">
-    <img src="https://img.shields.io/github/followers/adityayadav176?label=Followers&style=flat-square&color=00D9FF" alt="Followers" />
+    <img src="https://img.shields.io/github/followers/adityayadav176?style=for-the-badge&color=161B22&labelColor=0969DA&logo=github&label=FOLLOWERS" alt="GitHub followers" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/aditya-yadav-431675370/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ay6598aditya@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/adityayadav176">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
 ---
 
-## 01 / About Me
+<h2 align="center">◈ ABOUT ME</h2>
 
-I'm a BCA student and software developer passionate about building reliable, scalable, and real-world software systems.
+<p align="center">
+  I'm a BCA student and software developer interested in building<br/>
+  reliable, scalable, and production-oriented software systems.
+</p>
 
-My primary interests are **Backend Engineering, System Design, and Distributed Systems**. I enjoy designing APIs, handling data efficiently, and building applications that solve practical problems.
+<p align="center">
+  <b>Backend Engineering • System Design • Full Stack Development</b>
+</p>
 
-- 🎓 Pursuing BCA (Expected Graduation: 2027).
-- 💻 Focused on Backend Engineering and Software Development.
+- 🎓 BCA Student — Expected Graduation: 2027
+- 💻 Focused on backend engineering and full-stack development.
 - 🧠 Practicing Data Structures & Algorithms.
+- ☁️ Building applications with cloud infrastructure.
 - 🤖 Exploring Artificial Intelligence and Machine Learning.
 - ⚙️ Learning Distributed Systems and System Design.
-- 🌍 Actively contributing to open-source projects.
+- 🌍 Contributing to open-source projects.
 
 ---
 
-## 02 / Tech Stack
+<h2 align="center">◈ TECHNOLOGY STACK</h2>
 
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,js,python,mysql" alt="Languages" />
+<h3 align="center">Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,js,python,mysql&theme=dark" alt="Programming languages" />
 </p>
 
-### Frontend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite" alt="Frontend Technologies" />
+<h3 align="center">Frontend Development</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=dark" alt="Frontend technologies" />
 </p>
 
-### Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend Technologies" />
+<h3 align="center">Backend Development</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Backend technologies" />
 </p>
 
-### Databases & Caching
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,redis" alt="Databases" />
+<h3 align="center">Databases & Caching</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,redis&theme=dark" alt="Database technologies" />
 </p>
 
-### Cloud, Infrastructure & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,git,github,postman" alt="Tools and Infrastructure" />
+<h3 align="center">Cloud, Infrastructure & Tools</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,git,github,postman&theme=dark" alt="Cloud and developer tools" />
 </p>
 
-### Currently Exploring
-
-- Artificial Intelligence & Machine Learning
-- Distributed Systems
-- System Design
-- Cloud Architecture and Scalable Infrastructure
+<h3 align="center">Currently Exploring</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-111827?style=for-the-badge&logo=openai&logoColor=white" alt="Artificial Intelligence" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-111827?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Distributed%20Systems-111827?style=for-the-badge&logo=databricks&logoColor=white" alt="Distributed Systems" />
+  <img src="https://img.shields.io/badge/System%20Design-111827?style=for-the-badge&logo=diagramsdotnet&logoColor=white" alt="System Design" />
+</p>
 
 ---
 
-## 03 / Featured Projects
+<h2 align="center">◈ FEATURED PROJECTS</h2>
 
-### 01. Peer.Hiring — Full-Stack Recruitment Platform
+<h3>01. Peer.Hiring</h3>
 
-A recruitment platform designed to connect job seekers and recruiters with real-time communication and hiring workflows.
+<p>
+  <img src="https://img.shields.io/badge/FULL--STACK-0DCAF0?style=flat-square" alt="Full Stack" />
+  <img src="https://img.shields.io/badge/REAL--TIME-7C3AED?style=flat-square" alt="Real Time" />
+  <img src="https://img.shields.io/badge/RECRUITMENT-16A34A?style=flat-square" alt="Recruitment" />
+</p>
 
-**Key Engineering Features**
+**A full-stack recruitment platform connecting job seekers and recruiters through modern hiring workflows and real-time communication.**
 
-- JWT-based authentication and refresh-token management.
+**Engineering Highlights**
+- JWT authentication and refresh-token management.
 - Role-based authorization and protected routes.
 - Recruiter and candidate workflows.
-- Real-time communication using Socket.IO and WebRTC.
+- Real-time communication with Socket.IO and WebRTC.
 - Redis integration and background job processing.
-- Cloudinary-based media management.
-
-**Tech Stack**
+- Cloudinary media management.
 
 `React` `Node.js` `Express.js` `MongoDB` `Redis` `Socket.IO` `WebRTC` `BullMQ`
 
 <p>
   <a href="https://hiring-com.vercel.app/">
-    <img src="https://img.shields.io/badge/LIVE_DEMO-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+    <img src="https://img.shields.io/badge/EXPLORE_LIVE_PROJECT-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Peer.Hiring live project" />
   </a>
 </p>
 
-### 02. LiveScale — Video-on-Demand Backend
+---
 
-A backend infrastructure project focused on video uploading, processing, transcoding, storage, and streaming delivery.
+<h3>02. LiveScale</h3>
 
-**Key Engineering Features**
+<p>
+  <img src="https://img.shields.io/badge/BACKEND-2563EB?style=flat-square" alt="Backend" />
+  <img src="https://img.shields.io/badge/VIDEO_STREAMING-7C3AED?style=flat-square" alt="Video Streaming" />
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
+</p>
 
-- Multipart video uploads with presigned S3 URLs.
+**A video-on-demand backend infrastructure project focused on video uploads, transcoding, storage, and adaptive streaming delivery.**
+
+**Engineering Highlights**
+- Multipart uploads using presigned S3 URLs.
 - FFmpeg-powered video transcoding.
 - HLS streaming with multiple resolutions.
-- Redis and BullMQ-based background processing.
+- Redis and BullMQ background processing.
 - Preview sprite generation and VTT support.
 - Cursor-based pagination and caching.
 - AWS S3 and CloudFront integration.
 
-**Tech Stack**
-
 `Node.js` `Express.js` `MongoDB` `Redis` `BullMQ` `FFmpeg` `AWS S3` `CloudFront` `Docker` `Nginx`
 
-### 03. Workspace Pro — Productivity Application
+---
 
-A full-stack productivity application built using modern web technologies.
+<h3>03. Workspace Pro</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/PRODUCTIVITY-0DCAF0?style=flat-square" alt="Productivity" />
+  <img src="https://img.shields.io/badge/FULL--STACK-16A34A?style=flat-square" alt="Full Stack" />
+</p>
+
+**A full-stack productivity application built with modern web technologies.**
 
 **Key Features**
-
 - Authentication and protected application features.
-- Full-stack frontend and backend architecture.
+- Separate frontend and backend architecture.
 - Productivity-focused workflows.
 - Deployed frontend application.
-
-**Tech Stack**
 
 `React` `Node.js` `Express.js` `MongoDB` `JavaScript`
 
 <p>
   <a href="https://work-space-pro-frontend-l8bx.vercel.app/">
-    <img src="https://img.shields.io/badge/LIVE_DEMO-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+    <img src="https://img.shields.io/badge/LIVE_DEMO-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Workspace Pro live demo" />
   </a>
   <a href="https://github.com/adityayadav176/WorkSpacePro-Frontend">
-    <img src="https://img.shields.io/badge/FRONTEND-181717?style=for-the-badge&logo=github&logoColor=white" alt="Frontend Repository" />
+    <img src="https://img.shields.io/badge/FRONTEND_REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Frontend repository" />
   </a>
   <a href="https://github.com/adityayadav176/WorkSpacePro-Backend">
-    <img src="https://img.shields.io/badge/BACKEND-181717?style=for-the-badge&logo=github&logoColor=white" alt="Backend Repository" />
+    <img src="https://img.shields.io/badge/BACKEND_REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Backend repository" />
   </a>
 </p>
 
 ---
 
-## 04 / Open Source Contributions
+<h2 align="center">◈ OPEN SOURCE</h2>
 
-I enjoy contributing to open-source projects, collaborating with developers, understanding existing codebases, and solving real-world issues.
+<h3 align="center">GirlScript Summer of Code (GSSoC)</h3>
 
-### GirlScript Summer of Code (GSSoC)
+<p align="center">
+  <img src="https://img.shields.io/badge/OPEN_SOURCE-CONTRIBUTOR-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Open source contributor" />
+</p>
 
-- Open-source contributor.
-- 20+ merged pull requests.
-- 20+ issues worked on.
-- Experience with Git, GitHub workflows, collaborative development, and code reviews.
+<p align="center">
+  <img src="https://img.shields.io/badge/20%2B-MERGED%20PRs-16A34A?style=for-the-badge" alt="20 plus merged pull requests" />
+  <img src="https://img.shields.io/badge/20%2B-ISSUES%20WORKED%20ON-0969DA?style=for-the-badge" alt="20 plus issues worked on" />
+</p>
 
-**My Open-Source Focus**
-
-- Meaningful contributions to JavaScript and backend projects.
+- Collaborating with developers and maintainers.
+- Understanding existing codebases.
 - Improving code quality and developer experience.
-- Collaborating with maintainers and contributors.
+- Working with Git and GitHub collaboration workflows.
 
 <p align="center">
   <a href="https://github.com/adityayadav176?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-007BFF?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />
+    <img src="https://img.shields.io/badge/VIEW_MY_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="View repositories" />
   </a>
 </p>
 
 ---
 
-## 05 / GitHub Analytics
+<h2 align="center">◈ GITHUB ANALYTICS</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=adityayadav176&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityayadav176&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=adityayadav176&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityayadav176&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=adityayadav176&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+  <img width="70%" src="https://streak-stats.demolab.com/?user=adityayadav176&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-### Contribution Graph
+<h3 align="center">Contribution Activity</h3>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityayadav176&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityayadav176&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
 </p>
 
 ---
 
-## 06 / Connect With Me
+<h2 align="center">◈ LET'S CONNECT</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aditya-yadav-431675370/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Professional%20Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ay6598aditya@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/adityayadav176">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:ay6598aditya@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>Building systems. Solving problems. Contributing to open source.</i>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F54,100:00F7FF&height=110&section=footer" width="100%" alt="Footer" />
+  <i>"Great software is built one thoughtful decision at a time."</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00CFFF,50:102A56,100:050816&height=130&section=footer" width="100%" alt="Footer" />
 </p>
